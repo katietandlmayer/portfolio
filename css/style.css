@@ -18,12 +18,12 @@ h1, h2 {
 h2 {font-size: 2.5rem; }
 h3 {font-size: 1.25rem; color: #b26582;}
 h1.content {font-weight: bold; letter-spacing: .1rem; text-transform: uppercase;}
-h4 {background-color: #ff9500; font-size: .75rem;  display: inline-block; padding: 10px; border-radius: 5px; color: #fff;}
+h4 {background-color: #e26d08; font-size: .75rem;  display: inline-block; padding: 8px 10px; border-radius: 5px; color: #fff;}
 h4+h1 {font-size: 3rem;}
 
 a.nav-link {padding: 0 !important; margin-bottom: 15px; font-size: 1.25rem; font-weight: bold}
 a {color: #b26582; text-decoration: none; }
-a:hover {color: #ff9500;}
+a:hover {color: #e26d08;}
 a.nav-link {color: #232734; text-decoration: none; }
 a.nav-link:hover {color: #b26582;}
 h1 a {color: #232734;}
@@ -31,8 +31,8 @@ h1 a {color: #232734;}
 .project-tile a {color: #232734;}
 .project-tile a:hover img {/* scale: 103%; */ position: relative; top:-5px;}
 
-.burg-box {background-color: #b26582; color: #fff;}
-.burg-box a {background-color: #ff9500; padding: 10px 20px; border-radius: 15px; filter: drop-shadow(1px 4px 5px #854c63); color:#fff; }
+.burg-box {background-color: #69394b; color: #fff;}
+.burg-box a {background-color: #e26d08; padding: 10px 20px; border-radius: 15px; filter: drop-shadow(1px 4px 5px #854c63); color:#fff; font-size: .9rem; white-space: nowrap;}
 .burg-box a:hover {background-color: #ff9b0e; color: #fff; filter: drop-shadow(1px 8px 5px #854c63);}
 
 ul {padding-left: 20px;}
@@ -77,6 +77,9 @@ footer {font-size: .8rem; color: #b26582; margin-top: 100px; padding-bottom: 20p
 .brandingWrapper {bottom: -100px !important;}
 
 .projectDetail-tile- , .card- {filter: drop-shadow(1px 3px 1px #949494);}
+
+.primaryButtonsContainer button.actionBarBtn--submit { margin-bottom: 100px !important;}
+#form [data-role="page"][data-num-children]:not([data-num-children="0"] {margin: 0 !important; background-color: none !important;}
 
 @media (min-width: 576px) {
 

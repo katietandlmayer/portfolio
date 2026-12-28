@@ -1,6 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
 
 
+
+
  const buttons = document.querySelectorAll('.card, .close-btn');
 
 
@@ -35,6 +37,22 @@ buttons.forEach(button => {
   });
 });
 
+
+const grid = document.querySelector('.masonry'); // Target your masonry row
+const images = Array.from(grid.querySelectorAll('img'));
+
+Promise.all(
+  images
+    .filter(img => !img.complete)
+    .map(img => new Promise(resolve => {
+      img.onload = img.onerror = resolve;
+    }))
+).then(() => {
+  const msnry = new Masonry(grid, {
+    percentPosition: true
+  });
+  msnry.layout();
+});
 
 
 // end of js
